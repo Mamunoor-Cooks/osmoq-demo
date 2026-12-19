@@ -1,5 +1,5 @@
 # Osmoq demo
 
-The built Osmoq demo (landing page, login and teacher panel), served by GitHub Pages at https://mamunoor-cooks.github.io/osmoq-demo/
+The built Osmoq demo (landing page, Olympiads, join codes, and teacher and organisation panels), served by GitHub Pages at https://mamunoor-cooks.github.io/osmoq-demo/
 
-3D art: Microsoft Fluent Emoji, MIT licence (see `art/LICENSE.txt`). Fonts: Bubblegum Sans and Poppins, SIL Open Font License.
+3D art: Microsoft Fluent Emoji, MIT licence (see `art/LICENSE.txt`). Fonts: Bubblegum Sans, Poppins, Patrick Hand and Pacifico, SIL Open Font License; Luckiest Guy, Apache License 2.0.
